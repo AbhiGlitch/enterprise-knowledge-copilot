@@ -1,0 +1,27 @@
+# Northstar IT & Security Guide
+
+## 1. Account and Password Security
+
+Employees must use a unique password for their company account. Passwords must contain at least 12 characters. Employees must never share their passwords with colleagues, managers, or external parties.
+
+Multi-factor authentication (MFA) must be enabled for all company email and remote-access accounts.
+
+## 2. Company Laptop and Device Use
+
+Company laptops are provided for business activities. Employees may use them for limited personal tasks provided that such use does not interfere with work or violate company policy.
+
+Lost or stolen company devices must be reported to the IT Help Desk within one hour of discovery.
+
+## 3. Software Installation
+
+Employees must request approval from the IT department before installing new software on a company-managed laptop. Software downloaded from untrusted websites must not be installed.
+
+## 4. Security Incident Reporting
+
+Employees must report suspected malware, unusual account activity, accidental data sharing, or lost devices to the IT Help Desk immediately.
+
+## 5. Remote Network Access
+
+Employees connecting to company systems from outside the office must use the company-approved VPN. Public Wi-Fi should be avoided when accessing confidential company information unless the approved VPN is active.
+
+*This is a fictional sample document for software testing.*
