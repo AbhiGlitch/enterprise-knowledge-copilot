@@ -4,7 +4,7 @@ An AI-powered document question-answering system that uses **Retrieval-Augmented
 
 ## Live Demo
 
-- **Frontend:** https://enterprise-knowledge-frontend.onrender.com
+- **Frontend:** https://enterprise-knowledge-frontend-idzz.onrender.com
 - **Backend API:** https://enterprise-knowledge-backend-73yq.onrender.com
 - **API Documentation:** https://enterprise-knowledge-backend-73yq.onrender.com/docs
 
