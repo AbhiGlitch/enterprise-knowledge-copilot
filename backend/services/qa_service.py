@@ -41,7 +41,7 @@ def get_answer(question):
     """
 
     response = model.invoke(prompt)
-    output = response.content[0]["text"]
+    output = response.text
 
     answer = output
     relevant_sources = []

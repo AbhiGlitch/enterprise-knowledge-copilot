@@ -34,25 +34,3 @@ def create_vector_store(chunks):
 
     return vector_store
 
-def get_document_count():
-    vector_store = Chroma(
-        collection_name="enterprise_documents",
-        embedding_function=embeddings,
-        persist_directory="vector_db"
-    )
-
-    return vector_store._collection.count()
-
-
-def delete_document(file_path):
-    vector_store = Chroma(
-        collection_name="enterprise_documents",
-        embedding_function=embeddings,
-        persist_directory="vector_db"
-    )
-
-    vector_store._collection.delete(
-        where={"source": file_path}
-    )
-
-    return "Document deleted successfully!"

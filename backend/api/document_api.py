@@ -1,7 +1,5 @@
-
 from fastapi import APIRouter, UploadFile, File, HTTPException
 import os
-import shutil
 
 from backend.services.document_service import load_document
 from backend.services.chunk_service import split_documents

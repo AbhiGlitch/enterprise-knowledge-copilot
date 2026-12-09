@@ -1,6 +1,6 @@
 from backend.services.qa_service import get_answer
 
-question = "How many annual leave days do employees get, and what is the minimum password length?"
+question = "What is the minimum password length, and when should lost devices be reported?"
 
 result = get_answer(question)
 
